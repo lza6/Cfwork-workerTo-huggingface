@@ -1,0 +1,2 @@
+# Cfwork-workerTo-huggingface
+一键把你cfwork转到huggingface空间上面，从而实现去免CFwork免费套餐十万次的限制等
